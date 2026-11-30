@@ -61,7 +61,7 @@ const detail = document.querySelector("#architecture-detail");
 
 const details = {
   all: "Edge processing · consent · escalation · de-identification",
-  pes: "PES · MediaPipe in the browser · 0 camera video uploads",
+  pes: "Physical Exercise System · MediaPipe in the browser · 0 camera video uploads",
   mutual: "Mutual · staged access · explicit risk checks · one-tap human handoff",
   eldercare: "Ambient SOS · 433 MHz · 4G LTE · fixed physical caregiver alarm",
 };
