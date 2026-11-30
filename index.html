@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Solvita builds privacy-first preventive health and human-safety products for youth, adults, and solo-living seniors in Singapore."
+    />
+    <title>Solvita — Preventive care across life stages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Solvita home">
+        <span class="brand-glyph" aria-hidden="true"><i></i><i></i></span>
+        <span>solvita</span>
+      </a>
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation"
+      >
+        <span></span><span></span>
+      </button>
+      <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
+        <a href="#products">Products</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#evidence">Evidence</a>
+        <a class="nav-contact" href="mailto:pandarohit05@gmail.com">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Singapore · Founded 2026</p>
+          <h1 id="hero-title">Three support gaps.<br />One life-stage platform.</h1>
+          <p class="hero-lede">
+            Solvita is a preventive health and human-safety portfolio designed for
+            younger people, active adults, and solo-living seniors across Singapore and APAC.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">View the three products</a>
+            <a class="text-link" href="#architecture">Inspect the architecture <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="proof-strip" aria-label="Current portfolio evidence">
+            <div>
+              <dt>01 / PES</dt>
+              <dd><strong>Live</strong><span>Browser app</span></dd>
+            </div>
+            <div>
+              <dt>02 / Mutual</dt>
+              <dd><strong>Pre-prototype</strong><span>Governance-first</span></dd>
+            </div>
+            <div>
+              <dt>03 / Eldercare SOS</dt>
+              <dd><strong>Prototype</strong><span>Zero-Wi-Fi hardware</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="blueprint" aria-label="Solvita system architecture">
+          <div class="blueprint-head">
+            <p>Life-stage blueprint</p>
+            <span><i></i> System view</span>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Inspect a product architecture">
+            <button type="button" role="tab" aria-selected="true" data-product="all">All</button>
+            <button type="button" role="tab" aria-selected="false" data-product="pes">PES</button>
+            <button type="button" role="tab" aria-selected="false" data-product="mutual">Mutual</button>
+            <button type="button" role="tab" aria-selected="false" data-product="eldercare">SOS</button>
+          </div>
+          <div class="blueprint-flow" aria-live="polite">
+            <div class="blueprint-row blueprint-row-active" data-node="mutual">
+              <span class="node-index">Y</span>
+              <div>
+                <strong>Mutual</strong>
+                <p>Staged support → risk check → human handoff</p>
+              </div>
+              <span class="node-status">18–25 first</span>
+            </div>
+            <div class="blueprint-row blueprint-row-active" data-node="pes">
+              <span class="node-index">A</span>
+              <div>
+                <strong>PES</strong>
+                <p>Phone camera → MediaPipe → rep result</p>
+              </div>
+              <span class="node-status">0 video uploads</span>
+            </div>
+            <div class="blueprint-row blueprint-row-active" data-node="eldercare">
+              <span class="node-index">S</span>
+              <div>
+                <strong>Ambient SOS</strong>
+                <p>433 MHz trigger → 4G hub → fixed alarm</p>
+              </div>
+              <span class="node-status">&lt;8 sec dispatch target</span>
+            </div>
+          </div>
+          <div class="blueprint-base">
+            <span>Shared controls</span>
+            <p id="architecture-detail">Edge processing · consent · escalation · de-identification</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="thesis" id="evidence" aria-labelledby="thesis-title">
+        <p class="section-kicker">Why these three belong together</p>
+        <div class="thesis-layout">
+          <h2 id="thesis-title">Support should not disappear as people age, live alone, or need help out of hours.</h2>
+          <div class="thesis-notes">
+            <p>
+              Singapore’s ageing population, smaller households, and rising solo-living
+              patterns create different needs at different ages. The portfolio is unified
+              by a repeated operating model, not a shared app interface.
+            </p>
+            <dl>
+              <div><dt>Capture</dt><dd>lowest-friction local or ambient signal</dd></div>
+              <div><dt>Guard</dt><dd>consent, safety, and data controls</dd></div>
+              <div><dt>Escalate</dt><dd>human or caregiver response</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="products" id="products" aria-labelledby="products-title">
+        <header class="section-heading">
+          <p class="section-kicker">Portfolio / 2026–27</p>
+          <h2 id="products-title">Three products, three evidence stages.</h2>
+        </header>
+
+        <article class="product product-pes" aria-labelledby="pes-title">
+          <div class="product-summary">
+            <p class="product-label"><span>01</span> Adult preventive fitness</p>
+            <h3 id="pes-title">PES</h3>
+            <p class="product-deck">
+              A browser-based rep counter for push-ups and sit-ups, with timed tests and
+              2.4 km run tracking. Built to make training estimates visible before test day.
+            </p>
+            <div class="status-line"><span class="status-dot"></span><strong>Live app</strong> · Gate 1 demand validation</div>
+            <a class="button button-dark" href="https://physical-exercise-system.vercel.app" target="_blank" rel="noopener noreferrer">
+              Open the live app <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="pes-console" aria-label="PES verified feature summary">
+            <div class="console-head">
+              <span>PES / TEST SESSION</span>
+              <span class="console-live">LIVE</span>
+            </div>
+            <div class="rep-readout">
+              <div class="pose-frame" aria-hidden="true">
+                <span class="pose-head"></span>
+                <span class="pose-spine"></span>
+                <span class="pose-arm pose-arm-left"></span>
+                <span class="pose-arm pose-arm-right"></span>
+              </div>
+              <div class="rep-number">
+                <span>REPS</span>
+                <strong>18</strong>
+                <small>push-up estimate</small>
+              </div>
+            </div>
+            <dl class="console-specs">
+              <div><dt>Processing</dt><dd>On-device MediaPipe</dd></div>
+              <div><dt>Camera video</dt><dd>0 uploads</dd></div>
+              <div><dt>Scope</dt><dd>Training estimate</dd></div>
+            </dl>
+            <p class="disclaimer">Not affiliated with MINDEF, SAF, SPF, or SCDF. Counts are not official test results.</p>
+          </div>
+        </article>
+
+        <article class="product product-mutual" aria-labelledby="mutual-title">
+          <div class="safety-ladder" aria-label="Mutual staged safety and escalation flow">
+            <div class="ladder-label">Proposed safety ladder</div>
+            <ol>
+              <li><span>1</span><div><strong>Listen</strong><small>Calm, non-human guide</small></div></li>
+              <li><span>2</span><div><strong>Ground</strong><small>Clinician-reviewed support</small></div></li>
+              <li><span>3</span><div><strong>Check risk</strong><small>Explicit safety prompt at cues</small></div></li>
+              <li class="ladder-escalate"><span>4</span><div><strong>Hand off</strong><small>mindline 1771 · SOS 1767 · IMH CHAT · 995</small></div></li>
+            </ol>
+          </div>
+          <div class="product-summary">
+            <p class="product-label"><span>02</span> Youth mental resilience</p>
+            <h3 id="mutual-title">Mutual</h3>
+            <p class="product-deck">
+              A proposed grief and distress companion that is designed to notice risk,
+              remain present, and connect young people to human help—not replace it.
+            </p>
+            <div class="status-line"><span class="status-dot status-dot-muted"></span><strong>Pre-prototype</strong> · No clinical pilot yet</div>
+            <ul class="mutual-scope">
+              <li><strong>First stage:</strong> adults 18–25</li>
+              <li><strong>Staged access:</strong> minors only through approved institutional pathways</li>
+              <li><strong>Data position:</strong> no claim that messages remain on the phone</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="product product-sos" aria-labelledby="sos-title">
+          <div class="product-summary">
+            <p class="product-label"><span>03</span> Ambient eldercare</p>
+            <h3 id="sos-title">Ambient SOS</h3>
+            <p class="product-deck">
+              A smartphone-free, 3-node emergency alert loop for solo-living seniors,
+              with familiar wall triggers and a fixed caregiver alarm.
+            </p>
+            <div class="status-line"><span class="status-dot status-dot-terra"></span><strong>Hardware prototype</strong> · Hackathon MVP</div>
+          </div>
+          <div class="signal-flow" aria-label="Three-node eldercare signal flow">
+            <div class="node-card">
+              <span class="node-type">NODE 01</span>
+              <div class="wall-switch" aria-hidden="true"><i></i></div>
+              <strong>Room trigger</strong>
+              <small>433 MHz</small>
+            </div>
+            <div class="signal-arrow" aria-hidden="true"><span></span><b>RF</b></div>
+            <div class="node-card node-planter">
+              <span class="node-type">NODE 02</span>
+              <div class="planter" aria-hidden="true"><i></i><i></i></div>
+              <strong>Planter hub</strong>
+              <small>4G LTE / SIM7600</small>
+            </div>
+            <div class="signal-arrow" aria-hidden="true"><span></span><b>LTE</b></div>
+            <div class="node-card">
+              <span class="node-type">NODE 03</span>
+              <div class="alarm" aria-hidden="true"><i></i></div>
+              <strong>Caregiver alarm</strong>
+              <small>Physical DND bypass</small>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="architecture" id="architecture" aria-labelledby="architecture-title">
+        <div class="architecture-heading">
+          <p class="section-kicker">Shared governance</p>
+          <h2 id="architecture-title">Different sensors. The same accountability line.</h2>
+        </div>
+        <div class="accountability-list">
+          <div><span>01</span><h3>Data minimisation</h3><p>PES keeps pose processing on the phone. Mutual scopes personal data to the service need. Eldercare separates household and room routing data.</p></div>
+          <div><span>02</span><h3>Explicit escalation</h3><p>A product never becomes the sole clinical or emergency authority. Human helplines, caregivers, or institutional partners remain the response.</p></div>
+          <div><span>03</span><h3>Evidence before scale</h3><p>PES is in Gate 1 validation. Mutual requires ethics and clinical review. Eldercare is validated as a hardware prototype before household deployment.</p></div>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-title">
+        <p class="section-kicker">Build note / 2026</p>
+        <h2 id="contact-title">A working portfolio,<br />without overstating it.</h2>
+        <a class="button button-contact" href="mailto:pandarohit05@gmail.com">Talk to Solvita <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./" aria-label="Solvita home">
+        <span class="brand-glyph" aria-hidden="true"><i></i><i></i></span>
+        <span>solvita</span>
+      </a>
+      <p>Singapore · 2026</p>
+      <a href="mailto:pandarohit05@gmail.com">pandarohit05@gmail.com</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
